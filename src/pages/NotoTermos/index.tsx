@@ -7,7 +7,7 @@ export default function NotoTermos() {
   return (
     <NotoDocumento
       titulo="Termos de Uso do Noto"
-      atualizacao="Última atualização: 7 de dezembro de 2026 — Versão 1.0"
+      atualizacao="Última atualização: 7 de dezembro de 2026 — Versão 1.1"
       intro={
         <>
           Estes Termos regem o uso do aplicativo <strong style={forte}>Noto</strong>, fornecido pela{' '}
@@ -92,11 +92,24 @@ export default function NotoTermos() {
           ),
         },
         {
-          titulo: '8. Seus dados e backup',
+          titulo: '8. Guarda dos dados e backup: responsabilidade do usuário',
           texto: (
             <>
-              Como seus dados ficam no aparelho, desinstalar o app ou limpar os dados dele apaga suas músicas. Use o
-              backup do app e guarde cópias. A Lematec não tem cópia dos seus dados e não consegue recuperá-los.
+              Suas músicas, pastas, PDFs e ajustes ficam <strong style={forte}>exclusivamente no seu aparelho</strong>,
+              sob sua guarda e controle. A Lematec <strong style={forte}>não tem acesso, não guarda cópia e não tem
+              meios de recuperar</strong> esses dados.
+              <br /><br />
+              É de <strong style={forte}>responsabilidade exclusiva do usuário</strong>: fazer backups regulares (o app
+              oferece backup manual e automático), guardar cópias desses backups em outro local (computador, nuvem ou
+              outro aparelho) e cuidar da segurança do aparelho.
+              <br /><br />
+              A Lematec <strong style={forte}>não se responsabiliza</strong> por perda, apagamento ou corrupção de dados
+              causados por culpa exclusiva do usuário ou de terceiros (Código de Defesa do Consumidor, art. 12, § 3º,
+              III, e art. 14, § 3º, II), incluindo, entre outros: falta de backup; desinstalar o app ou limpar os dados
+              dele; restauração de fábrica ou formatação do aparelho; perda, roubo, quebra, defeito ou troca do aparelho
+              ou do cartão de memória; atualizações do Android ou ações de outros aplicativos; apagar, mover ou alterar
+              arquivos de backup; restaurar um backup antigo ou de outra origem; uso do app em aparelho modificado
+              (root) ou fora das condições previstas pelo fabricante.
             </>
           ),
         },
