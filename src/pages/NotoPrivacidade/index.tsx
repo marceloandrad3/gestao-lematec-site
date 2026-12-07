@@ -7,7 +7,7 @@ export default function NotoPrivacidade() {
   return (
     <NotoDocumento
       titulo="Política de Privacidade do Noto"
-      atualizacao="Última atualização: 7 de dezembro de 2026 — Versão 1.0"
+      atualizacao="Última atualização: 7 de dezembro de 2026 — Versão 1.1"
       intro={
         <>
           Esta Política de Privacidade explica como o aplicativo <strong style={forte}>Noto</strong> (Android),
@@ -155,7 +155,8 @@ export default function NotoPrivacidade() {
               apagar tudo em <strong style={forte}>Configurações do Android → Apps → Noto → Armazenamento → Limpar
               dados</strong>, ou desinstalando o app. Arquivos de backup ficam na pasta escolhida até você apagá-los. O
               Noto não tem conta de usuário, e a Lematec não mantém cópias dos seus dados — por isso não há dados nossos a
-              excluir. Dados tratados pelo Google seguem os prazos da política do Google.
+              excluir nem a recuperar. A guarda dos dados e os backups são de responsabilidade do usuário (ver{' '}
+              <a href="/noto/termos" style={link}>Termos de Uso, item 8</a>). Dados tratados pelo Google seguem os prazos da política do Google.
             </>
           ),
         },
