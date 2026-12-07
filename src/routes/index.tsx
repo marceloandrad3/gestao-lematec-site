@@ -6,6 +6,10 @@ import Termos from '@/pages/Termos'
 import AppPage from '@/pages/App'
 import AppIphone from '@/pages/AppIphone'
 import AppAndroid from '@/pages/AppAndroid'
+import Produtos from '@/pages/Produtos'
+import NotoPage from '@/pages/Noto'
+import NotoPrivacidade from '@/pages/NotoPrivacidade'
+import NotoTermos from '@/pages/NotoTermos'
 
 export const router = createBrowserRouter([
   { path: '/', element: <HomePage /> },
@@ -14,4 +18,8 @@ export const router = createBrowserRouter([
   { path: '/app', element: <AppPage /> },
   { path: '/app/iphone', element: <AppIphone /> },
   { path: '/app/android', element: <AppAndroid /> },
+  { path: '/produtos', element: <Produtos /> },
+  { path: '/noto', element: <NotoPage /> },
+  { path: '/noto/privacidade', element: <NotoPrivacidade /> },
+  { path: '/noto/termos', element: <NotoTermos /> },
 ])
