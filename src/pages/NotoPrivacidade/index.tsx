@@ -7,7 +7,7 @@ export default function NotoPrivacidade() {
   return (
     <NotoDocumento
       titulo="Política de Privacidade do Noto"
-      atualizacao="Última atualização: 7 de dezembro de 2026 — Versão 1.1"
+      atualizacao="Última atualização: 7 de dezembro de 2026 — Versão 1.2"
       intro={
         <>
           Esta Política de Privacidade explica como o aplicativo <strong style={forte}>Noto</strong> (Android),
@@ -54,8 +54,9 @@ export default function NotoPrivacidade() {
           titulo: '4. Arquivos que você escolhe',
           texto: (
             <>
-              Ao importar um PDF ou restaurar um backup, o Noto lê apenas o arquivo que você selecionou no seletor de
-              arquivos do Android. O conteúdo é processado e guardado no aparelho.
+              O Noto só acessa a pasta Documents/Noto, que você autoriza uma vez na tela do Android, e as pastas e arquivos que
+              você selecionar no seletor de arquivos do Android. Ao importar um PDF ou restaurar um backup, o conteúdo é
+              processado e guardado no aparelho.
             </>
           ),
         },
@@ -108,7 +109,7 @@ export default function NotoPrivacidade() {
           texto: (
             <>
               O backup gera um arquivo .zip com suas músicas, pastas e ajustes e o grava em uma pasta do seu aparelho
-              (por padrão, a pasta Download, ou outra que você escolher). O Noto não envia o backup para nenhum servidor.
+              (por padrão, a pasta Documents/Noto, ou outra que você escolher). O Noto não envia o backup para nenhum servidor.
               Se você copiar esse arquivo para uma nuvem ou outro aparelho, isso é feito por você, com o serviço de sua
               escolha.
             </>
