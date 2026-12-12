@@ -7,7 +7,7 @@ export default function NotoPrivacidade() {
   return (
     <NotoDocumento
       titulo="Política de Privacidade do Noto"
-      atualizacao="Última atualização: 7 de dezembro de 2026 — Versão 1.2"
+      atualizacao="Última atualização: 12 de dezembro de 2026 — Versão 1.3"
       intro={
         <>
           Esta Política de Privacidade explica como o aplicativo <strong style={forte}>Noto</strong> (Android),
@@ -98,9 +98,19 @@ export default function NotoPrivacidade() {
               <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style={link}>
                 Política de Privacidade do Google
               </a>. A resposta dessa verificação, gerada pelo Google, é conferida por um servidor da Lematec hospedado no
-              Google Cloud, que <strong style={forte}>não guarda</strong> o resultado nem dados pessoais. Sem internet, o
-              Noto continua funcionando por até 30 dias; depois disso pede conexão para confirmar a licença — nenhuma
-              música é apagada.
+              Google Cloud. Quando há uma compra, o comprovante enviado pelo Google Play é conferido junto ao Google e{' '}
+              <strong style={forte}>não é guardado</strong>.
+              <br />
+              <br />
+              <strong style={forte}>Teste grátis de 30 dias:</strong> para que cada aparelho use o teste uma única vez, o
+              servidor guarda apenas um código derivado do identificador do aparelho (Android ID), transformado de forma
+              irreversível (hash com chave secreta) — o identificador em si não é gravado — e a data de início do teste.
+              O Google Play também registra, pelo recurso de integridade, que o teste já foi usado naquele aparelho.
+              Esses registros não contêm seu nome, e-mail, músicas ou qualquer conteúdo do app.
+              <br />
+              <br />
+              Sem internet, o Noto continua funcionando por até 7 dias durante o teste grátis e por até 30 dias depois da
+              compra; depois disso pede conexão para confirmar a licença — nenhuma música é apagada.
             </>
           ),
         },
@@ -155,8 +165,10 @@ export default function NotoPrivacidade() {
               Os dados ficam no aparelho enquanto você os mantiver. Você pode apagar músicas e pastas dentro do app, ou
               apagar tudo em <strong style={forte}>Configurações do Android → Apps → Noto → Armazenamento → Limpar
               dados</strong>, ou desinstalando o app. Arquivos de backup ficam na pasta escolhida até você apagá-los. O
-              Noto não tem conta de usuário, e a Lematec não mantém cópias dos seus dados — por isso não há dados nossos a
-              excluir nem a recuperar. A guarda dos dados e os backups são de responsabilidade do usuário (ver{' '}
+              Noto não tem conta de usuário, e a Lematec não mantém cópias das suas músicas, pastas ou ajustes. O único
+              registro guardado pela Lematec é o do teste grátis descrito no item 7 (código do aparelho e data de início),
+              mantido para impedir que o teste seja repetido; você pode pedir a exclusão dele pelo contato do item 13. A
+              guarda dos dados e os backups são de responsabilidade do usuário (ver{' '}
               <a href="/noto/termos" style={link}>Termos de Uso, item 8</a>). Dados tratados pelo Google seguem os prazos da política do Google.
             </>
           ),
