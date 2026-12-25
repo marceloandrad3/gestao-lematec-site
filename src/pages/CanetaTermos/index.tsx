@@ -29,7 +29,7 @@ const ITENS = [
   },
   {
     titulo: '6. Guarda dos dados',
-    texto: 'Os seus registros ficam somente no seu celular. A Lematec não tem acesso a eles, não guarda cópia e não tem como recuperá-los. Desinstalar o app, limpar os dados, formatar, perder ou trocar o celular apaga tudo. Faça cópias em Ajustes, Exportar dados. As fotos não vão nesse arquivo, e ele não tem senha: guarde em lugar seguro.',
+    texto: 'Os seus registros ficam somente no seu celular. A Lematec não acessa, não guarda cópia e não tem como recuperar os registros. Desinstalar o app, limpar os dados, formatar, perder ou trocar o celular apaga tudo. Faça cópias em Ajustes, Exportar dados. As fotos não vão nesse arquivo, e ele não tem senha: guarde em lugar seguro.',
     destaque: true,
   },
   {
