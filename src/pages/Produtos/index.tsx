@@ -39,6 +39,34 @@ export default function Produtos() {
           </div>
           <div style={{ color: noto.verde, fontWeight: 700, fontSize: '15px' }}>Conhecer o Noto →</div>
         </a>
+
+        <a
+          href="/caneta-em-dia"
+          style={{
+            display: 'flex',
+            gap: '24px',
+            alignItems: 'center',
+            flexWrap: 'wrap',
+            marginTop: '24px',
+            padding: '28px',
+            borderRadius: '20px',
+            textDecoration: 'none',
+            color: noto.texto,
+            fontFamily: noto.fonte,
+            background: `radial-gradient(ellipse 120% 120% at 0% 0%, ${noto.auroraTopo} 0%, ${noto.fundo} 70%)`,
+            border: `1px solid ${noto.bordaVidro}`,
+          }}
+        >
+          <img src="/caneta-em-dia-icon.png" alt="Caneta em Dia" width={88} height={88} style={{ width: "88px", height: "88px", borderRadius: '22px', boxShadow: '0 0 40px rgba(143,214,75,0.3)' }} />
+          <div style={{ flex: '1 1 280px' }}>
+            <div style={{ fontFamily: noto.mono, fontSize: '11px', letterSpacing: '3px', color: noto.verde }}>DIÁRIO DE TRATAMENTO · ANDROID</div>
+            <div style={{ fontSize: '28px', fontWeight: 800, margin: '6px 0' }}>Caneta em Dia</div>
+            <div style={{ color: noto.apagado, fontSize: '15px', lineHeight: 1.6 }}>
+              Um diário para quem faz tratamento com canetas de GLP-1: organiza, lembra e mostra o progresso.
+            </div>
+          </div>
+          <div style={{ color: noto.verde, fontWeight: 700, fontSize: '15px' }}>Conhecer o Caneta em Dia →</div>
+        </a>
       </div>
     </div>
   );
