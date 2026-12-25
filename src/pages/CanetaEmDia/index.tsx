@@ -2,7 +2,7 @@ import { CanetaLayout } from '@/components/caneta/CanetaLayout';
 import { noto } from '@/components/noto/NotoLayout';
 
 const FUNCOES = [
-  { titulo: 'Lembrete da aplicação', texto: 'Aviso no dia e horário que você cadastrou, mesmo com o app fechado, e um segundo aviso se não houver registro.' },
+  { titulo: 'Lembrete da aplicação', texto: 'Aviso no dia e horário que você cadastrou e um segundo aviso se não houver registro. Depende das permissões e dos ajustes do celular.' },
   { titulo: 'Rodízio dos locais', texto: 'Um mapa do corpo mostra onde foi a última aplicação e qual é o próximo local da sequência.' },
   { titulo: 'Progresso', texto: 'Gráfico de tendência do peso, medidas e fotos, com a meta que você ou seu médico definiu.' },
   { titulo: 'Sintomas, água e proteína', texto: 'Registro rápido, em poucos toques, para acompanhar o dia a dia.' },

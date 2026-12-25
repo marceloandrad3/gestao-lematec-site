@@ -1,6 +1,6 @@
 import { CanetaDocumento } from '@/components/caneta/CanetaLayout';
 
-// Mesmo texto da tela "Política de privacidade" do app (strings privacy_* do projeto AppCanetas).
+// Mesmo texto do app (strings privacy_* do projeto AppCanetas).
 // Ao mudar aqui, mudar também no app, com nova data e versão.
 const ITENS = [
   {
@@ -36,8 +36,8 @@ const ITENS = [
     texto: 'Os dados são protegidos pelo isolamento de aplicativos do Android e pelo bloqueio de tela do celular. O PDF e o arquivo exportado não têm senha: guarde-os em lugar seguro.',
   },
   {
-    titulo: '9. Crianças',
-    texto: 'O app não é direcionado a crianças.',
+    titulo: '9. Crianças e adolescentes',
+    texto: 'O app é destinado a pessoas com 18 anos ou mais e não é direcionado a crianças nem a adolescentes.',
   },
   {
     titulo: '10. Seus direitos',

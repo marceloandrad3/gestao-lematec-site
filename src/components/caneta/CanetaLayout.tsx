@@ -60,7 +60,10 @@ export function CanetaLayout({ children }: { children: ReactNode }) {
   );
 }
 
-/** Página de texto legal (Privacidade / Termos) no visual do Caneta em Dia. */
+/**
+ * Página de texto legal (Privacidade / Termos) no visual do Caneta em Dia. Letra de 16px (corpo 12)
+ * e destaque nos itens que limitam direitos: Código de Defesa do Consumidor, art. 54, §§ 3º e 4º.
+ */
 export function CanetaDocumento({
   titulo,
   atualizacao,
@@ -70,7 +73,7 @@ export function CanetaDocumento({
   titulo: string;
   atualizacao: string;
   intro: ReactNode;
-  itens: { titulo: string; texto: ReactNode }[];
+  itens: { titulo: string; texto: ReactNode; destaque?: boolean }[];
 }) {
   return (
     <CanetaLayout>
@@ -80,20 +83,29 @@ export function CanetaDocumento({
         </div>
         <h1 style={{ fontSize: '36px', fontWeight: 800, margin: '8px 0' }}>{titulo}</h1>
         <p style={{ color: noto.apagado, fontSize: '14px', marginBottom: '24px' }}>{atualizacao}</p>
-        <div style={{ color: noto.texto, lineHeight: 1.8, fontSize: '15px', marginBottom: '40px' }}>{intro}</div>
+        <div style={{ color: noto.texto, lineHeight: 1.8, fontSize: '16px', marginBottom: '40px' }}>{intro}</div>
         {itens.map((item) => (
           <section
             key={item.titulo}
             style={{
               background: noto.vidro,
-              border: `1px solid ${noto.bordaVidro}`,
+              border: item.destaque ? `2px solid ${noto.verde}` : `1px solid ${noto.bordaVidro}`,
               borderRadius: '16px',
               padding: '24px',
               marginBottom: '16px',
             }}
           >
             <h2 style={{ fontSize: '17px', fontWeight: 700, color: noto.verde, marginBottom: '12px' }}>{item.titulo}</h2>
-            <div style={{ color: noto.apagado, lineHeight: 1.85, fontSize: '14.5px' }}>{item.texto}</div>
+            <div
+              style={{
+                color: item.destaque ? noto.texto : noto.apagado,
+                fontWeight: item.destaque ? 600 : 400,
+                lineHeight: 1.75,
+                fontSize: '16px',
+              }}
+            >
+              {item.texto}
+            </div>
           </section>
         ))}
       </div>
