@@ -19,7 +19,7 @@ const ITENS = [
   },
   {
     titulo: '4. O que fica por sua conta',
-    texto: 'Você é responsável por conferir o que digita, como medicamento, dose, unidade, dias, horários e validade da receita. Gráficos, médias, contagens e o relatório são contas feitas com o que você digitou, sem avaliação clínica: confira antes de mostrar ao médico. O rodízio só segue uma ordem de locais e não avalia a sua pele nem a forma de aplicar. A contagem de dias fora da geladeira não diz se o medicamento está bom para uso: confira a bula.',
+    texto: 'Você é responsável por conferir o que digita, como medicamento, dose, unidade, dias, horários e validade da receita. Gráficos, médias, contagens e o relatório são contas feitas com o que você digitou, sem avaliação clínica: confira antes de mostrar ao médico. O local da aplicação é o que você marcar. O app não indica onde aplicar.',
     destaque: true,
   },
   {
@@ -76,7 +76,7 @@ export default function CanetaTermos() {
   return (
     <CanetaDocumento
       titulo="Termos de Uso do Caneta em Dia"
-      atualizacao="Última atualização: 25 de dezembro de 2026. Versão 1.0."
+      atualizacao="Última atualização: 28 de dezembro de 2026. Versão 1.2."
       intro="Estes Termos valem para o uso do aplicativo Caneta em Dia, da Lematec LTDA. Leia antes de usar. Os itens em destaque dizem o que o app não faz e o que fica por sua conta. Ao tocar em Começar ou usar o app, você concorda com estes Termos. Se não concordar, não use o app."
       itens={ITENS}
     />

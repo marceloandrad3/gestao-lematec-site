@@ -11,7 +11,6 @@ import NotoPage from '@/pages/Noto'
 import NotoPrivacidade from '@/pages/NotoPrivacidade'
 import NotoTermos from '@/pages/NotoTermos'
 import CanetaEmDiaPage from '@/pages/CanetaEmDia'
-import CanetaPrivacidade from '@/pages/CanetaPrivacidade'
 import CanetaTermos from '@/pages/CanetaTermos'
 
 export const router = createBrowserRouter([
@@ -26,6 +25,5 @@ export const router = createBrowserRouter([
   { path: '/noto/privacidade', element: <NotoPrivacidade /> },
   { path: '/noto/termos', element: <NotoTermos /> },
   { path: '/caneta-em-dia', element: <CanetaEmDiaPage /> },
-  { path: '/caneta-em-dia/privacidade', element: <CanetaPrivacidade /> },
   { path: '/caneta-em-dia/termos', element: <CanetaTermos /> },
 ])
