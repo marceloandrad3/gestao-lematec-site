@@ -4,7 +4,7 @@ import { noto } from '@/components/noto/NotoLayout';
 const FUNCOES = [
   { titulo: 'Lembrete da aplicação', texto: 'Aviso no dia e horário que você cadastrou e um segundo aviso se não houver registro. Depende das permissões e dos ajustes do celular.' },
   { titulo: 'Locais de aplicação', texto: 'Você marca onde aplicou, e o app mostra o último local registrado.' },
-  { titulo: 'Progresso', texto: 'Gráficos do peso, das medidas e das doses, e fotos, com a meta que você ou seu médico definiu.' },
+  { titulo: 'Progresso', texto: 'Gráficos do peso, das medidas e das doses, com a meta que você ou seu médico definiu.' },
   { titulo: 'Sintomas, água e proteína', texto: 'Sintomas junto com a aplicação; água e proteína em poucos toques.' },
   { titulo: 'Receita e consulta', texto: 'Aviso antes de a receita vencer e na véspera da consulta.' },
   { titulo: 'Caneta em uso', texto: 'Quantas doses restam, quando ela acaba e quando começa a próxima.' },
