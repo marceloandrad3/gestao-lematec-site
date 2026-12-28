@@ -3,11 +3,11 @@ import { noto } from '@/components/noto/NotoLayout';
 
 const FUNCOES = [
   { titulo: 'Lembrete da aplicação', texto: 'Aviso no dia e horário que você cadastrou e um segundo aviso se não houver registro. Depende das permissões e dos ajustes do celular.' },
-  { titulo: 'Rodízio dos locais', texto: 'Um mapa do corpo mostra onde foi a última aplicação e qual é o próximo local da sequência.' },
-  { titulo: 'Progresso', texto: 'Gráfico de tendência do peso, medidas e fotos, com a meta que você ou seu médico definiu.' },
-  { titulo: 'Sintomas, água e proteína', texto: 'Registro rápido, em poucos toques, para acompanhar o dia a dia.' },
+  { titulo: 'Locais de aplicação', texto: 'Você marca onde aplicou, e o app mostra o último local registrado.' },
+  { titulo: 'Progresso', texto: 'Gráficos do peso, das medidas e das doses, e fotos, com a meta que você ou seu médico definiu.' },
+  { titulo: 'Sintomas, água e proteína', texto: 'Sintomas junto com a aplicação; água e proteína em poucos toques.' },
   { titulo: 'Receita e consulta', texto: 'Aviso antes de a receita vencer e na véspera da consulta.' },
-  { titulo: 'Caneta em uso', texto: 'Quantas doses restam e há quantos dias ela está fora da geladeira.' },
+  { titulo: 'Caneta em uso', texto: 'Quantas doses restam, quando ela acaba e quando começa a próxima.' },
   { titulo: 'Relatório em PDF', texto: 'Aplicações, peso, medidas e sintomas do período, para levar à consulta.' },
   { titulo: 'Widgets', texto: 'Próxima aplicação, peso e resumo do dia na tela inicial do celular.' },
   { titulo: 'Seus dados são seus', texto: 'Sem cadastro e sem internet: tudo fica no celular. Exporte ou apague quando quiser.' },
