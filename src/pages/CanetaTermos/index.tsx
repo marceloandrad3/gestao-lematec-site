@@ -47,7 +47,7 @@ const ITENS = [
   },
   {
     titulo: '10. Preço e reembolso',
-    texto: 'O app é grátis por 15 dias, contados da primeira abertura com internet, uma vez por celular. Depois, para fazer novos registros, é preciso comprar o app, em um pagamento único, sem assinatura. Sem a compra, você continua vendo, corrigindo, apagando e exportando o que já registrou, e os lembretes e o relatório continuam. O preço aparece no app e no Google Play antes da compra. O app precisa de internet de tempos em tempos para conferir o teste ou a compra, e pode exigir a atualização pelo Google Play para continuar funcionando. O pagamento e o reembolso seguem as regras do Google Play, sem prejuízo dos direitos do Código de Defesa do Consumidor.',
+    texto: 'O app é grátis por 15 dias, contados da primeira abertura com internet, uma vez por celular. Depois, para fazer novos registros, é preciso comprar o app, em um pagamento único, sem assinatura. Sem a compra, você continua vendo, corrigindo, apagando e exportando o que já registrou, e os lembretes e o relatório continuam. O preço aparece no app e no Google Play antes da compra. Durante o teste, o app precisa de internet de tempos em tempos. Depois da compra, ele funciona naquele celular sem internet e sem prazo. Para reinstalar ou trocar de celular, é preciso internet e a mesma conta do Google. Quando houver versão nova, o app pode exigir a atualização pelo Google Play para continuar funcionando. O pagamento e o reembolso seguem as regras do Google Play, sem prejuízo dos direitos do Código de Defesa do Consumidor.',
   },
   {
     titulo: '11. Responsabilidade',
@@ -76,7 +76,7 @@ export default function CanetaTermos() {
   return (
     <CanetaDocumento
       titulo="Termos de Uso do Caneta em Dia"
-      atualizacao="Última atualização: 28 de dezembro de 2026. Versão 1.3."
+      atualizacao="Última atualização: 29 de dezembro de 2026. Versão 1.4."
       intro="Estes Termos valem para o uso do aplicativo Caneta em Dia, da Lematec LTDA. Leia antes de usar. Os itens em destaque dizem o que o app não faz e o que fica por sua conta. Ao tocar em Começar ou usar o app, você concorda com estes Termos. Se não concordar, não use o app."
       itens={ITENS}
     />
