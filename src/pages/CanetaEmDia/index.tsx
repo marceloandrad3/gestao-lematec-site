@@ -1,6 +1,8 @@
 import { CanetaLayout } from '@/components/caneta/CanetaLayout';
 import { noto } from '@/components/noto/NotoLayout';
 
+const LOJA = 'https://play.google.com/store/apps/details?id=com.lematec.canetaemdia';
+
 const FUNCOES = [
   { titulo: 'Lembrete da aplicação', texto: 'Aviso no dia e horário que você cadastrou e um segundo aviso se não houver registro. Depende das permissões e dos ajustes do dispositivo.' },
   { titulo: 'Locais de aplicação', texto: 'Você marca onde aplicou, e o app mostra o último local registrado.' },
@@ -50,23 +52,20 @@ export default function CanetaEmDiaPage() {
           <div style={{ fontFamily: noto.mono, fontSize: '12px', letterSpacing: '2px', color: noto.apagado }}>
             SEM CADASTRO · SEM ANÚNCIOS · DADOS SÓ NO DISPOSITIVO
           </div>
-          <span
-            aria-disabled="true"
-            title="O Caneta em Dia ainda não foi publicado no Google Play"
+          <a
+            href={LOJA}
             style={{
               marginTop: '6px',
-              padding: '12px 24px',
+              padding: '14px 24px',
               borderRadius: '12px',
               background: `linear-gradient(135deg, ${noto.verdeClaro}, ${noto.verde})`,
               color: noto.sobreVerde,
               fontWeight: 700,
               fontSize: '15px',
-              opacity: 0.6,
-              cursor: 'not-allowed',
             }}
           >
-            Em breve no Google Play
-          </span>
+            Ver no Google Play
+          </a>
         </div>
       </section>
 
