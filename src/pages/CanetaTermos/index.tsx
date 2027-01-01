@@ -24,12 +24,12 @@ const ITENS = [
   },
   {
     titulo: '5. Lembretes podem falhar',
-    texto: 'Os lembretes dependem das permissões, da bateria, do som, do relógio e dos ajustes do celular, e o fabricante ou o Android podem atrasar ou bloquear os avisos. Por isso, um aviso pode chegar atrasado ou não chegar. A tela Garantir lembretes ajuda a conferir esses itens. Não use o app como única forma de lembrar do tratamento.',
+    texto: 'Os lembretes dependem das permissões, da bateria, do som, do relógio e dos ajustes do dispositivo, e o fabricante ou o Android podem atrasar ou bloquear os avisos. Por isso, um aviso pode chegar atrasado ou não chegar. A tela Garantir lembretes ajuda a conferir esses itens. Não use o app como única forma de lembrar do tratamento.',
     destaque: true,
   },
   {
     titulo: '6. Guarda dos dados',
-    texto: 'Os seus registros ficam somente no seu celular. A Lematec não acessa, não guarda cópia e não tem como recuperar os registros. Desinstalar o app, limpar os dados, formatar, perder ou trocar o celular apaga tudo. Faça cópias em Ajustes, Exportar dados. As fotos não vão nesse arquivo, e ele não tem senha: guarde em lugar seguro.',
+    texto: 'Os seus registros ficam somente no seu dispositivo. A Lematec não acessa, não guarda cópia e não tem como recuperar os registros. Desinstalar o app, limpar os dados, formatar, perder ou trocar o dispositivo apaga tudo. Quem comprou o app pode fazer cópias em Ajustes, Exportar backup, e trazê-las de volta em Restaurar backup. O arquivo leva os registros, as fotos e os ajustes e não tem senha: guarde em lugar seguro, fora do dispositivo.',
     destaque: true,
   },
   {
@@ -47,16 +47,16 @@ const ITENS = [
   },
   {
     titulo: '10. Preço e reembolso',
-    texto: 'O app é grátis por 15 dias, contados da primeira abertura com internet, uma vez por celular. Depois, para fazer novos registros, é preciso comprar o app, em um pagamento único, sem assinatura. Sem a compra, você continua vendo, corrigindo, apagando e exportando o que já registrou, e os lembretes e o relatório continuam. O preço aparece no app e no Google Play antes da compra. Durante o teste, o app precisa de internet de tempos em tempos. Depois da compra, ele funciona naquele celular sem internet e sem prazo. Para reinstalar ou trocar de celular, é preciso internet e a mesma conta do Google. Quando houver versão nova, o app pode exigir a atualização pelo Google Play para continuar funcionando. O pagamento e o reembolso seguem as regras do Google Play, sem prejuízo dos direitos do Código de Defesa do Consumidor.',
+    texto: 'O app é grátis por 15 dias, contados da primeira abertura com internet, uma vez por dispositivo. Depois, para fazer novos registros, é preciso comprar o app, em um pagamento único, sem assinatura. Sem a compra, você continua vendo, corrigindo e apagando o que já registrou, e os lembretes e o relatório continuam. Exportar e restaurar backup é só para quem comprou, também durante o teste. O preço aparece no app e no Google Play antes da compra. Durante o teste, o app precisa de internet de tempos em tempos. Depois da compra, ele funciona naquele dispositivo sem internet e sem prazo. Para reinstalar ou trocar de dispositivo, é preciso internet e a mesma conta do Google. Quando houver versão nova, o app pode exigir a atualização pelo Google Play para continuar funcionando. O pagamento e o reembolso seguem as regras do Google Play, sem prejuízo dos direitos do Código de Defesa do Consumidor.',
   },
   {
     titulo: '11. Responsabilidade',
-    texto: 'A Lematec responde pelo app na forma da lei. Ela não responde por danos quando ficar provado que o defeito não existe ou que o dano veio de culpa exclusiva sua ou de terceiros (Código de Defesa do Consumidor, art. 12, § 3º, e art. 14, § 3º), nem por caso fortuito ou força maior (Código Civil, art. 393). Podem ser exemplos, conforme o caso: dado digitado errado; decisão de tratamento tomada sem orientação profissional; permissão negada ou ajuste do celular que bloqueia avisos; falta de cópia dos dados; perda, defeito ou acesso ao celular por outra pessoa; app modificado ou instalado fora do Google Play; defeito, falta ou efeito do medicamento, que cabem ao fabricante e a quem o vendeu ou receitou. Nada nestes Termos retira ou reduz direitos que a lei garante a você.',
+    texto: 'A Lematec responde pelo app na forma da lei. Ela não responde por danos quando ficar provado que o defeito não existe ou que o dano veio de culpa exclusiva sua ou de terceiros (Código de Defesa do Consumidor, art. 12, § 3º, e art. 14, § 3º), nem por caso fortuito ou força maior (Código Civil, art. 393). Podem ser exemplos, conforme o caso: dado digitado errado; decisão de tratamento tomada sem orientação profissional; permissão negada ou ajuste do dispositivo que bloqueia avisos; falta de cópia dos dados; perda, defeito ou acesso ao dispositivo por outra pessoa; app modificado ou instalado fora do Google Play; defeito, falta ou efeito do medicamento, que cabem ao fabricante e a quem o vendeu ou receitou. Nada nestes Termos retira ou reduz direitos que a lei garante a você.',
     destaque: true,
   },
   {
     titulo: '12. Atualizações, suporte e encerramento',
-    texto: 'O app pode mudar, ganhar ou perder funções por atualizações no Google Play. Não há garantia de que funcione sem interrupções ou em todos os aparelhos. A Lematec pode encerrar a distribuição do app; nesse caso, exporte os seus dados enquanto ele estiver instalado. O suporte é por e-mail, no endereço do item Contato.',
+    texto: 'O app pode mudar, ganhar ou perder funções por atualizações no Google Play. Não há garantia de que funcione sem interrupções ou em todos os aparelhos. A Lematec pode encerrar a distribuição do app; nesse caso, enquanto o app estiver instalado, você pode salvar o relatório em PDF e, se comprou o app, exportar um backup. O suporte é por e-mail, no endereço do item Contato.',
   },
   {
     titulo: '13. Mudanças nestes Termos',
@@ -76,7 +76,7 @@ export default function CanetaTermos() {
   return (
     <CanetaDocumento
       titulo="Termos de Uso do Caneta em Dia"
-      atualizacao="Última atualização: 29 de dezembro de 2026. Versão 1.4."
+      atualizacao="Última atualização: 30 de dezembro de 2026. Versão 1.5."
       intro="Estes Termos valem para o uso do aplicativo Caneta em Dia, da Lematec LTDA. Leia antes de usar. Os itens em destaque dizem o que o app não faz e o que fica por sua conta. Ao tocar em Começar ou usar o app, você concorda com estes Termos. Se não concordar, não use o app."
       itens={ITENS}
     />

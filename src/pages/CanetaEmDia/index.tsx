@@ -2,15 +2,15 @@ import { CanetaLayout } from '@/components/caneta/CanetaLayout';
 import { noto } from '@/components/noto/NotoLayout';
 
 const FUNCOES = [
-  { titulo: 'Lembrete da aplicação', texto: 'Aviso no dia e horário que você cadastrou e um segundo aviso se não houver registro. Depende das permissões e dos ajustes do celular.' },
+  { titulo: 'Lembrete da aplicação', texto: 'Aviso no dia e horário que você cadastrou e um segundo aviso se não houver registro. Depende das permissões e dos ajustes do dispositivo.' },
   { titulo: 'Locais de aplicação', texto: 'Você marca onde aplicou, e o app mostra o último local registrado.' },
   { titulo: 'Progresso', texto: 'Gráficos do peso, das medidas e das doses, com a meta que você ou seu médico definiu.' },
-  { titulo: 'Sintomas, água e proteína', texto: 'Sintomas junto com a aplicação; água e proteína em poucos toques.' },
+  { titulo: 'Sintomas', texto: 'Anotados junto com a aplicação, com a intensidade.' },
   { titulo: 'Receita e consulta', texto: 'Aviso antes de a receita vencer e na véspera da consulta.' },
   { titulo: 'Caneta em uso', texto: 'Quantas doses restam, quando ela acaba e quando começa a próxima.' },
-  { titulo: 'Relatório em PDF', texto: 'Aplicações, peso, medidas e sintomas do período, para levar à consulta.' },
-  { titulo: 'Widgets', texto: 'Próxima aplicação, peso e resumo do dia na tela inicial do celular.' },
-  { titulo: 'Seus dados são seus', texto: 'Sem cadastro e sem internet: tudo fica no celular. Exporte ou apague quando quiser.' },
+  { titulo: 'Relatório em PDF', texto: 'Linha do tempo e tabela com aplicações, doses, peso, medidas, sintomas e treinos do período, para levar à consulta. A altura é opcional.' },
+  { titulo: 'Widgets', texto: 'Próxima aplicação, peso e resumo do dia na tela inicial do dispositivo.' },
+  { titulo: 'Seus dados são seus', texto: 'Sem cadastro: seus registros ficam só no dispositivo. Corrija ou apague quando quiser. Quem comprou o app pode fazer backup.' },
 ];
 
 export default function CanetaEmDiaPage() {
@@ -48,7 +48,7 @@ export default function CanetaEmDiaPage() {
           }}
         >
           <div style={{ fontFamily: noto.mono, fontSize: '12px', letterSpacing: '2px', color: noto.apagado }}>
-            SEM CADASTRO · SEM ANÚNCIOS · DADOS SÓ NO CELULAR
+            SEM CADASTRO · SEM ANÚNCIOS · DADOS SÓ NO DISPOSITIVO
           </div>
           <span
             aria-disabled="true"
